@@ -1,0 +1,11 @@
+﻿  Generating RPC stubs and proxies...
+  mtfo_server_content.cpp
+  mtfo_server_network.cpp
+  mtfo_server_proxy.cpp
+  mtfo_server_stub.cpp
+  mtfo_server_world.cpp
+  코드를 생성하고 있습니다.
+  Previous IPDB not found, fall back to full compilation.
+  All 859 functions were compiled because no usable IPDB/IOBJ from previous compilation was found.
+  코드를 생성했습니다.
+  mtfo-server.vcxproj -> C:\Users\dnlfis42\study\project\mtfo-server\x64\Release\mtfo-server.exe
